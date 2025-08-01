@@ -1,0 +1,44 @@
+=== Stock Trading Menu ===
+1. View Market
+2. Buy Stock
+3. Sell Stock
+4. View Portfolio
+0. Exit
+Enter choice: 1
+Market Data:
+Google LLC (GOOG): $2696.83
+Apple Inc. (AAPL): $154.52
+Tesla Inc. (TSLA): $698.13
+
+=== Stock Trading Menu ===
+1. View Market
+2. Buy Stock
+3. Sell Stock
+4. View Portfolio
+0. Exit
+Enter choice: 2
+Enter stock symbol to buy: AAPL
+Enter quantity: 5
+Bought 5 shares of AAPL
+
+=== Stock Trading Menu ===
+1. View Market
+2. Buy Stock
+3. Sell Stock
+4. View Portfolio
+0. Exit
+Enter choice: 4
+Portfolio of Alice:
+AAPL: 5 shares @ $156.95646857484778
+Total Portfolio Value: $784.7823428742389
+Available Balance: $9220.873309292034
+
+=== Stock Trading Menu ===
+1. View Market
+2. Buy Stock
+3. Sell Stock
+4. View Portfolio
+0. Exit
+Enter choice: 0
+Exiting.
+
